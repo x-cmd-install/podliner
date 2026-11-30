@@ -32,7 +32,7 @@ Total: **36,567** lines of code across **329** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.5.0` (2026-11-17)
-- **Last commit**: 2026-11-17
+- **Last commit**: 2026-11-29
 - **Assets in release**: 10
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **36,567** lines of code across **329** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 29 · **Open issues**: 1 · **Commits**: 308
+- **Releases**: 55 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 29 · **Open issues**: 1 · **Commits**: 310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 0 | 0 | 3 | 0 | 4 |
-| last60d | 2026-09-30 | 6 | 0 | 0 | 4 | 0 | 27 |
-| 90d | 2026-08-31 | 10 | 9 | 0 | 7 | 0 | 90 |
-| last180d | 2026-06-02 | 10 | 9 | 0 | 7 | 0 | 90 |
-| 360d | 2025-12-04 | 17 | 9 | 0 | 17 | 0 | 126 |
-| last720d | 2024-12-09 | 55 | 12 | 0 | 29 | 1 | 308 |
+| 30d | 2026-10-31 | 3 | 0 | 0 | 3 | 0 | 6 |
+| last60d | 2026-10-01 | 5 | 0 | 0 | 4 | 0 | 8 |
+| 90d | 2026-09-01 | 10 | 9 | 0 | 7 | 0 | 92 |
+| last180d | 2026-06-03 | 10 | 9 | 0 | 7 | 0 | 92 |
+| 360d | 2025-12-05 | 17 | 9 | 0 | 17 | 0 | 128 |
+| last720d | 2024-12-10 | 55 | 12 | 0 | 29 | 1 | 310 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for podliner lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:44:44Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:54:31Z._
