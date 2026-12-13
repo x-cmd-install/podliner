@@ -14,11 +14,11 @@ x install podliner
 
 ## Code insight
 
-Total: **36,567** lines of code across **329** files in the top 5 languages.
+Total: **36,653** lines of code across **331** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CSharp | 34,684 | 3,277 | 7,153 | 313 |
+| CSharp | 34,770 | 3,282 | 7,171 | 315 |
 | Python | 1,181 | 34 | 196 | 8 |
 | Sh | 316 | 28 | 51 | 2 |
 | PowerShell | 236 | 26 | 33 | 1 |
@@ -31,8 +31,8 @@ Total: **36,567** lines of code across **329** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.5.0` (2026-11-17)
-- **Last commit**: 2026-11-29
+- **Latest**: `v2.5.1` (2026-12-12)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 10
 
 ## Popularity
@@ -41,33 +41,33 @@ Total: **36,567** lines of code across **329** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 29 · **Open issues**: 1 · **Commits**: 310
+- **Releases**: 56 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 29 · **Open issues**: 1 · **Commits**: 311
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 0 | 0 | 2 | 0 | 4 |
-| last60d | 2026-10-13 | 3 | 0 | 0 | 3 | 0 | 6 |
-| 90d | 2026-09-13 | 9 | 5 | 0 | 7 | 0 | 53 |
-| last180d | 2026-06-15 | 10 | 9 | 0 | 7 | 0 | 92 |
-| 360d | 2025-12-17 | 17 | 9 | 0 | 17 | 0 | 128 |
-| last720d | 2024-12-22 | 55 | 12 | 0 | 29 | 1 | 310 |
+| 30d | 2026-11-13 | 3 | 0 | 0 | 2 | 0 | 3 |
+| last60d | 2026-10-14 | 4 | 0 | 0 | 3 | 0 | 7 |
+| 90d | 2026-09-14 | 10 | 4 | 0 | 7 | 0 | 41 |
+| last180d | 2026-06-16 | 11 | 9 | 0 | 7 | 0 | 93 |
+| 360d | 2025-12-18 | 18 | 9 | 0 | 17 | 0 | 129 |
+| last720d | 2024-12-23 | 56 | 12 | 0 | 29 | 1 | 311 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [install-macos.sh](https://github.com/timkicker/podliner/releases/download/v2.5.0/install-macos.sh) | 5.7 KiB | `native/darwin/x64` |
-| [install.ps1](https://github.com/timkicker/podliner/releases/download/v2.5.0/install.ps1) | 11.0 KiB | `other` |
-| [install.sh](https://github.com/timkicker/podliner/releases/download/v2.5.0/install.sh) | 5.2 KiB | `other` |
-| [podliner-linux-arm64.tar.gz](https://github.com/timkicker/podliner/releases/download/v2.5.0/podliner-linux-arm64.tar.gz) | 30.3 MiB | `native/linux/arm64` |
-| [podliner-linux-x64.tar.gz](https://github.com/timkicker/podliner/releases/download/v2.5.0/podliner-linux-x64.tar.gz) | 31.7 MiB | `native/unknown` |
-| [podliner-osx-arm64.tar.gz](https://github.com/timkicker/podliner/releases/download/v2.5.0/podliner-osx-arm64.tar.gz) | 30.4 MiB | `native/darwin/arm64` |
-| [podliner-osx-x64.tar.gz](https://github.com/timkicker/podliner/releases/download/v2.5.0/podliner-osx-x64.tar.gz) | 31.9 MiB | `native/darwin/x64` |
-| [podliner-win-x64.exe](https://github.com/timkicker/podliner/releases/download/v2.5.0/podliner-win-x64.exe) | 332.4 MiB | `other` |
-| [podliner-win-x64.zip](https://github.com/timkicker/podliner/releases/download/v2.5.0/podliner-win-x64.zip) | 148.0 MiB | `other` |
-| [SHA256SUMS](https://github.com/timkicker/podliner/releases/download/v2.5.0/SHA256SUMS) | 780 B | `other` |
+| [install-macos.sh](https://github.com/timkicker/podliner/releases/download/v2.5.1/install-macos.sh) | 5.7 KiB | `native/darwin/x64` |
+| [install.ps1](https://github.com/timkicker/podliner/releases/download/v2.5.1/install.ps1) | 11.0 KiB | `other` |
+| [install.sh](https://github.com/timkicker/podliner/releases/download/v2.5.1/install.sh) | 5.2 KiB | `other` |
+| [podliner-linux-arm64.tar.gz](https://github.com/timkicker/podliner/releases/download/v2.5.1/podliner-linux-arm64.tar.gz) | 30.3 MiB | `native/linux/arm64` |
+| [podliner-linux-x64.tar.gz](https://github.com/timkicker/podliner/releases/download/v2.5.1/podliner-linux-x64.tar.gz) | 31.7 MiB | `native/unknown` |
+| [podliner-osx-arm64.tar.gz](https://github.com/timkicker/podliner/releases/download/v2.5.1/podliner-osx-arm64.tar.gz) | 29.9 MiB | `native/darwin/arm64` |
+| [podliner-osx-x64.tar.gz](https://github.com/timkicker/podliner/releases/download/v2.5.1/podliner-osx-x64.tar.gz) | 31.9 MiB | `native/darwin/x64` |
+| [podliner-win-x64.exe](https://github.com/timkicker/podliner/releases/download/v2.5.1/podliner-win-x64.exe) | 330.6 MiB | `other` |
+| [podliner-win-x64.zip](https://github.com/timkicker/podliner/releases/download/v2.5.1/podliner-win-x64.zip) | 146.5 MiB | `other` |
+| [SHA256SUMS](https://github.com/timkicker/podliner/releases/download/v2.5.1/SHA256SUMS) | 780 B | `other` |
 
 ## Improve this data
 
@@ -78,4 +78,4 @@ Install metadata for podliner lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:00:05Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:33:22Z._
