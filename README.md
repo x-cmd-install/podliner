@@ -47,12 +47,12 @@ Total: **36,653** lines of code across **331** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 3 | 0 | 0 | 2 | 0 | 3 |
-| last60d | 2026-10-16 | 4 | 0 | 0 | 3 | 0 | 7 |
-| 90d | 2026-09-16 | 9 | 4 | 0 | 7 | 0 | 41 |
-| last180d | 2026-06-18 | 11 | 9 | 0 | 7 | 0 | 93 |
-| 360d | 2025-12-20 | 18 | 9 | 0 | 17 | 0 | 129 |
-| last720d | 2024-12-25 | 56 | 12 | 0 | 29 | 1 | 311 |
+| 30d | 2026-11-16 | 3 | 0 | 0 | 2 | 0 | 3 |
+| last60d | 2026-10-17 | 4 | 0 | 0 | 3 | 0 | 7 |
+| 90d | 2026-09-17 | 9 | 4 | 0 | 7 | 0 | 41 |
+| last180d | 2026-06-19 | 11 | 9 | 0 | 7 | 0 | 93 |
+| 360d | 2025-12-21 | 18 | 9 | 0 | 16 | 0 | 129 |
+| last720d | 2024-12-26 | 56 | 12 | 0 | 29 | 1 | 311 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for podliner lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:02:43Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:26:04Z._
