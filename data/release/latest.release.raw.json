@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 31795187,
       "digest": "sha256:bb24ee8da1e528c438f260976ff46eac65ce4b2ac82a125a4eeb5bf612632695",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-12T22:46:05Z",
       "updated_at": "2026-12-12T22:46:06Z",
       "browser_download_url": "https://github.com/timkicker/podliner/releases/download/v2.5.1/podliner-linux-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 33198490,
       "digest": "sha256:0d8a544837410c7408dd0f8498f5770121685d6499b3b6b12c14a8fe44a59cf5",
-      "download_count": 75,
+      "download_count": 82,
       "created_at": "2026-12-12T22:46:05Z",
       "updated_at": "2026-12-12T22:46:07Z",
       "browser_download_url": "https://github.com/timkicker/podliner/releases/download/v2.5.1/podliner-linux-x64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 346662316,
       "digest": "sha256:a82d435f4a21232a615cd21ea4386b54ab1d5c1fe4efd8bb0a3d9ddbff2e876f",
-      "download_count": 94,
+      "download_count": 100,
       "created_at": "2026-12-12T22:46:07Z",
       "updated_at": "2026-12-12T22:46:21Z",
       "browser_download_url": "https://github.com/timkicker/podliner/releases/download/v2.5.1/podliner-win-x64.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 780,
       "digest": "sha256:67968d8f0831560a61d9cec8b527fb8b9fbad7acf7e00d63fa6c01cb98dd3449",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-12T22:46:07Z",
       "updated_at": "2026-12-12T22:46:08Z",
       "browser_download_url": "https://github.com/timkicker/podliner/releases/download/v2.5.1/SHA256SUMS"
